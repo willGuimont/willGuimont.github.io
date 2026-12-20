@@ -1,0 +1,33 @@
+<article class="project-card">
+	<a class="project-card-media" href="{{ project.permalink }}" aria-label="View {{ project.title }}">
+		{%- if project.extra.screenshot %}
+		{%- set image = get_image_metadata(path=project.colocated_path ~ project.extra.screenshot) %}
+		<img src="{{ project.permalink ~ project.extra.screenshot }}"
+			alt="{{ project.extra.screenshot_alt | default(value=project.title) }}"
+			width="{{ image.width }}" height="{{ image.height }}"
+			decoding="async" loading="lazy">
+		{%- else %}
+		<span class="project-screenshot-placeholder" role="img" aria-label="Screenshot placeholder">
+			<span aria-hidden="true">&lt;/&gt;</span>
+			<small>Screenshot coming soon</small>
+		</span>
+		{%- endif %}
+	</a>
+	<div class="project-card-body">
+		{%- if project.date %}
+		<time class="project-card-year" datetime="{{ project.date }}">{{ project.date | date(format="%Y") }}</time>
+		{%- elif project.extra.blog_post %}
+		{%- set blog_post = get_page(path=project.extra.blog_post) %}
+		<time class="project-card-year" datetime="{{ blog_post.date }}">{{ blog_post.date | date(format="%Y") }}</time>
+		{%- elif project.extra.year %}
+		<time class="project-card-year" datetime="{{ project.extra.year }}">{{ project.extra.year }}</time>
+		{%- endif %}
+		{%- if card_heading_tag == "h4" %}
+		<h4><a href="{{ project.permalink }}">{% if project.extra.course_code %}{{ project.extra.course_code }}<br>{% endif %}{{ project.title }}</a></h4>
+		{%- else %}
+		<h3><a href="{{ project.permalink }}">{% if project.extra.course_code %}{{ project.extra.course_code }}<br>{% endif %}{{ project.title }}</a></h3>
+		{%- endif %}
+		<p>{{ project.description }}</p>
+		<a class="project-card-link" href="{{ project.permalink }}">View project <span aria-hidden="true">→</span></a>
+	</div>
+</article>

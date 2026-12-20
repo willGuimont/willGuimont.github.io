@@ -4,7 +4,7 @@ description = "A collection of tiny Zig projects, including a software 3D render
 weight = 1
 [extra]
 year = 2026
-category = "Web Apps"
+category = "Interactive Labs"
 app_url = "https://willguimont.com/tiny-lab/"
 action_label = "Explore the projects"
 source_url = "https://github.com/willGuimont/tiny-lab"

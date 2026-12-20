@@ -12,6 +12,10 @@ screenshot = "screenshot.png"
 screenshot_alt = "Tea Shelf showing an empty collection ready for its first saved tea"
 +++
 
+{% <alert warning={true}> %}
+This project was mostly vibe coded. Use at your own risks.
+{% </alert> %}
+
 Tea Shelf is a static, local-first PWA for saving Camellia Sinensis teas, caching product details, and tracking brew timers.
 
 It lets you:

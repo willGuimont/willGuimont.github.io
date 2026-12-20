@@ -11,4 +11,8 @@ screenshot = "screenshot.png"
 screenshot_alt = "Nelligan poetry notebook home screen"
 +++
 
+{% <alert warning={true}> %}
+This project was mostly vibe coded. Use at your own risks.
+{% </alert> %}
+
 Nelligan is a small web application for memorizing poetry. It helps you progressively hide parts of a poem, recall them from memory, and repeat the process until you can recite the complete text.

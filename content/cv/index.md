@@ -134,13 +134,13 @@ One of four admission scholarships awarded to incoming software engineering stud
 
 **Université Laval, Québec · Fall 2021; Winter 2023, 2024, and 2025**
 
-GLO-4030 and GLO-7030, Deep Learning. Responsible for laboratories, grading, and the design of teaching material. In Winter 2025, I took responsibility for the entire course apart from lectures.
+GLO-4030 and GLO-7030, Deep Learning. Responsible for laboratories, grading, and the design of teaching material. In Winter 2025, I took responsibility for the entire course apart from lectures. Repository: [glo4030-labs](https://github.com/ulaval-damas/glo4030-labs).
 
 #### Teaching Assistant — Mobile Robotics
 
 **Université Laval, Québec · Winter 2022; Fall 2022, 2023, and 2024**
 
-GLO-4001 and GLO-7021, Introduction to Mobile Robotics. Responsible for laboratories, grading, and the design of teaching material.
+GLO-4001 and GLO-7021, Introduction to Mobile Robotics. Responsible for laboratories, grading, and the design of teaching material. Repositories: [glo4001](https://github.com/norlab-ulaval/glo4001), [glo4001-ros](https://github.com/norlab-ulaval/glo4001-ros), and [glo4001-esp32-robot](https://github.com/norlab-ulaval/glo4001-esp32-robot).
 
 #### Teaching Assistant — Multidisciplinary Design Project
 
@@ -152,13 +152,13 @@ GLO-3013, Multidisciplinary Design Project. Helped redesign the course and devel
 
 **Université Laval, Québec · Summer 2023**
 
-GLO-2001 and IFT-2001, Operating Systems for Engineering and Operating Systems. Created new teaching material on Bash and Docker.
+GLO-2001 and IFT-2001, Operating Systems for Engineering and Operating Systems. Created new teaching material on Bash and Docker. Repositories: [IFT2001-Scripting](https://github.com/ulavalIFTGLOateliers/IFT2001-Scripting) and [IFT2001-Docker](https://github.com/ulavalIFTGLOateliers/IFT2001-Docker).
 
 #### Teaching Assistant — Introduction to Software Engineering Processes
 
 **Université Laval, Québec · Winter 2021**
 
-GLO-2003, Introduction to Software Engineering Processes. Graded practical assignments, mentored students, and designed teaching material.
+GLO-2003, Introduction to Software Engineering Processes. Graded practical assignments, mentored students, and designed teaching material. Repositories: [Exercice-TDD-string-calculator](https://github.com/glo2003/Exercice-TDD-string-calculator), [UTournament](https://github.com/glo2003/UTournament), [Exercice-CleanCode-Refactoring-Court](https://github.com/glo2003/Exercice-CleanCode-Refactoring-Court), and [Exercice-CleanCode-Refactoring-Longue](https://github.com/glo2003/Exercice-CleanCode-Refactoring-Longue).
 
 ### Research and industry
 

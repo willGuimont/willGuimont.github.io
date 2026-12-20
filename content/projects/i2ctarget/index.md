@@ -1,7 +1,7 @@
 +++
 title = "I2CTarget"
 description = "An Arduino library for writing I²C target (non-controller) devices"
-weight = 213
+weight = 214
 [extra]
 year = 2026
 category = "Libraries"

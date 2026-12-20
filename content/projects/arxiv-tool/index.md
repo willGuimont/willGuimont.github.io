@@ -6,6 +6,7 @@ weight = 220
 [extra]
 category = "Libraries"
 year = 2025
+pypi_url = "https://pypi.org/project/arxiv-tool/"
 source_url = "https://github.com/willGuimont/arxiv_tool"
 screenshot = "project.svg"
 screenshot_alt = "Illustration of a paper source tree being packaged for an arXiv submission"
@@ -13,7 +14,7 @@ screenshot_alt = "Illustration of a paper source tree being packaged for an arXi
 
 `arxiv_tool` is a Python command-line utility for preparing paper source trees for upload to arXiv. It packages the required submission files into a clean output directory using `arxiv-collector`.
 
-Install it with pip:
+Install it from [PyPI](https://pypi.org/project/arxiv-tool/) with pip:
 
 ```bash
 pip install arxiv_tool

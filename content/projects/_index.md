@@ -1,12 +1,15 @@
 +++
 title = "wigum::projects"
-description = "Web apps, games, and libraries I have built"
+description = "Interactive labs, libraries, games, web apps, teaching material, tools, and experiments I have built"
 sort_by = "weight"
 template = "projects.html"
 page_template = "project.html"
 [extra]
-categories = ["Libraries", "Games", "Web Apps"]
+categories = ["Libraries", "Interactive Labs", "Games", "Pedagogy", "Tools & Experiments", "Web Apps"]
 seo_title = "Projects"
+
+[extra.subsections]
+"Tools & Experiments" = ["Games", "Tools", "Algorithms & Experiments"]
 +++
 
 A collection of projects you can use, play, or build with.

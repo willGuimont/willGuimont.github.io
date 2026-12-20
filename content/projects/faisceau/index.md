@@ -4,7 +4,7 @@ description = "Browser-based visualizations of data structures and algorithms po
 weight = 2
 [extra]
 year = 2026
-category = "Web Apps"
+category = "Interactive Labs"
 app_url = "https://willguimont.com/faisceau/"
 action_label = "Explore the visualizations"
 screenshot = "project.svg"

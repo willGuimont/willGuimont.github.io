@@ -2,7 +2,7 @@
 title = "raylib_mojo"
 description = "Mojo bindings for building games and graphical applications with raylib and raygui"
 date = 2026-08-21
-weight = 215
+weight = 216
 [extra]
 category = "Libraries"
 source_url = "https://github.com/willGuimont/raylib_mojo"

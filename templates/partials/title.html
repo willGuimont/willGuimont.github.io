@@ -3,7 +3,11 @@
 	{{- config.extra.seo_home_title -}}
 {%- else -%}
 	{%- if page?.title -%}
-		{%- set prefix = page.title -%}
+		{%- if page?.extra?.course_code -%}
+			{%- set prefix = page.extra.course_code ~ ": " ~ page.title -%}
+		{%- else -%}
+			{%- set prefix = page.title -%}
+		{%- endif -%}
 		{%- if current_path is matching(pat="^/projects/[^/]+/$") -%}
 			{%- set prefix = prefix ~ " — Project" -%}
 		{%- endif -%}
