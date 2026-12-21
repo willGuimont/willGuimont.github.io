@@ -5,7 +5,7 @@ template = "about.html"
 [extra]
 name = "William Guimont-Martin"
 location = "Québec, Canada"
-email = "william.guimont-martin@norlab.ulaval.ca"
+email = "willGuimont@gmail.com"
 intro = "I'm a researcher, programmer, and educator. I'm currently pursuing a Ph.D. in computer science at Université Laval, working at the intersection of robotics, artificial intelligence, and computer vision."
 +++
 
@@ -49,4 +49,4 @@ My [full CV](@/cv/index.md) includes the complete education, experience, awards,
 
 ## Contact
 
-[Email](mailto:william.guimont-martin@norlab.ulaval.ca) · <a href="https://github.com/willGuimont" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://scholar.google.com/citations?user=sZIyj3IAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+[Email](mailto:willGuimont@gmail.com) · <a href="https://github.com/willGuimont" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://scholar.google.com/citations?user=sZIyj3IAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>

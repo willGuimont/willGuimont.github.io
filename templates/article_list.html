@@ -29,15 +29,16 @@
 	{%- endfor -%}
 </div> #}
 
-<p>
+<p class="article-list-meta">
 	<small>
+		{%- if section and section.relative_path == "blog/_index.md" -%}
+			<a href="{{ get_url(path='@/blog-archive/index.md') }}">Browse archive by year</a> ·
+		{%- endif -%}
 		{%- if config.taxonomies | length > 0 -%}
-		    {%- for taxon in config.taxonomies -%}
-			    {%- set taxon_name = taxon.name -%}
-			    <a href="{{- get_url(path='$TAXON', lang=lang) | replace(from="$TAXON", to=taxon.name) | lower -}}">
+			{%- for taxon in config.taxonomies -%}
+				<a href="{{- get_url(path='$TAXON', lang=lang) | replace(from="$TAXON", to=taxon.name) | lower -}}">
 					{{ <translate key="filter_by_taxon" default="Filter by $TAXON" language_strings /> | replace(from="$TAXON", to=taxon.name) }}
-			    </a>
-			    <br />
+				</a> ·
 			{%- endfor %}
 		{%- endif %}
 		{{ <translate key="posts" number={number_of_posts} default="$NUMBER posts in total" language_strings /> }}

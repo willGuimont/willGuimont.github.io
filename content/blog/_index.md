@@ -5,7 +5,7 @@ sort_by = "date"
 insert_anchor_links = "heading"
 template = "article_list.html"
 page_template = "article.html"
-paginate_by = 5
+paginate_by = 10
 [extra]
 seo_title = "Blog"
 +++

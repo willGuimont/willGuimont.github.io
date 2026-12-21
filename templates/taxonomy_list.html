@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block content %}
+	{%- set number_of_terms = terms | length -%}
+	{%- set taxon_name = taxonomy.name -%}
+	{%- set_global popular_terms = [] -%}
+	{%- set_global single_terms = [] -%}
+	{%- for term in terms -%}
+		{%- if term.pages | length >= 2 -%}
+			{%- set_global popular_terms = [...popular_terms, term] -%}
+		{%- else -%}
+			{%- set_global single_terms = [...single_terms, term] -%}
+		{%- endif -%}
+	{%- endfor -%}
+
+	<h1>{{- <translate key={taxon_name ~ "_title"} default={taxonomy.name | capitalize} language_strings /> -}}</h1>
+
+	<p>
+		<small>
+			{{ <translate key={taxonomy.name} number={number_of_terms} default={"$NUMBER " ~ taxonomy.name} language_strings /> }} ·
+			<a href="{{ get_url(path='@/blog-archive/index.md') }}">Browse archive by year</a>
+		</small>
+	</p>
+
+	{%- if popular_terms | length > 0 %}
+	<section class="tag-group" aria-labelledby="main-topics">
+		<h2 id="main-topics"><a class="zola-anchor" href="#main-topics" aria-label="Anchor link for: Main topics">Main topics</a></h2>
+		<ul class="tags">
+			{%- for term in popular_terms -%}
+				<li>
+					<a href="{{ current_url }}{{ term.slug }}">
+						<span class="tag">{{ term.name }}</span>
+						<span class="count">{{ term.pages | length }}</span>
+					</a>
+				</li>
+			{%- endfor -%}
+		</ul>
+	</section>
+	{%- endif %}
+
+	{%- if single_terms | length > 0 %}
+	<section class="tag-group" aria-labelledby="other-tags">
+		<h2 id="other-tags"><a class="zola-anchor" href="#other-tags" aria-label="Anchor link for: Other tags">Other tags</a></h2>
+		<ul class="tags tags-secondary">
+			{%- for term in single_terms -%}
+				<li>
+					<a href="{{ current_url }}{{ term.slug }}">
+						<span class="tag">{{ term.name }}</span>
+						<span class="count">{{ term.pages | length }}</span>
+					</a>
+				</li>
+			{%- endfor -%}
+		</ul>
+	</section>
+	{%- endif %}
+
+	{% block details %}{% endblock details %}
+{% endblock content %}

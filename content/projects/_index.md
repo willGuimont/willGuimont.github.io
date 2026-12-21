@@ -1,12 +1,12 @@
 +++
 title = "wigum::projects"
-description = "Libraries, interactive labs, games, teaching material, tools, experiments, web apps, and 3D-printable models I have built"
+description = "Libraries, interactive labs, games, teaching material, presentations, tools, experiments, web apps, and 3D-printable models I have built"
 sort_by = "weight"
 insert_anchor_links = "heading"
 template = "projects.html"
 page_template = "project.html"
 [extra]
-categories = ["Libraries", "Interactive Labs", "Games", "Pedagogy", "Tools & Experiments", "Web Apps", "3D Printing"]
+categories = ["Libraries", "Interactive Labs", "Games", "Pedagogy", "Presentations", "Tools & Experiments", "Web Apps", "3D Printing"]
 seo_title = "Projects"
 
 [extra.subsections]

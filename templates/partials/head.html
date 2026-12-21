@@ -115,12 +115,12 @@
 	<meta property="og:title" content="{% include 'partials/title.html' %}" />
 	<meta property="og:description" content="{% include 'partials/description.html' %}" />
 	<meta property="og:url" content="{{ canonical_url | safe }}" />
-	<meta property="og:type" content="{% if page and current_path is matching(pat='^/blog/') %}article{% else %}website{% endif %}" />
+	<meta property="og:type" content="{% if page and page.date and current_path is matching(pat='^/blog/') %}article{% else %}website{% endif %}" />
 	<meta property="og:locale" content="{{ <translate key='date_locale' default='en_US' language_strings /> }}" />
 	{%- if social_image %}
 	<meta property="og:image" content="{{ social_image | safe }}" />
 	{%- endif %}
-	{%- if page and current_path is matching(pat='^/blog/') %}
+	{%- if page and page.date and current_path is matching(pat='^/blog/') %}
 	<meta property="article:published_time" content="{{ page.date | date(format='%Y-%m-%d') }}" />
 		{%- if page.updated %}
 	<meta property="article:modified_time" content="{{ page.updated | date(format='%Y-%m-%d') }}" />

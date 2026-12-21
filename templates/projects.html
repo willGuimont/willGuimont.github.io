@@ -4,6 +4,18 @@
 <header class="projects-heading">
 	<h1><code>{{ section.title }}</code></h1>
 	{{ section.content | safe }}
+	<nav class="projects-jump-nav" aria-label="Project categories">
+		{%- for category in section.extra.categories %}
+		{%- set category_id = category | slugify %}
+		{%- set_global count = 0 %}
+		{%- for project in section.pages %}
+			{%- if project.extra.category == category %}
+				{%- set_global count = count + 1 %}
+			{%- endif %}
+		{%- endfor %}
+		<a class="projects-jump-pill" href="#{{ category_id }}">{{ category }} <span class="projects-jump-count">{{ count }}</span></a>
+		{%- endfor %}
+	</nav>
 </header>
 
 {%- for category in section.extra.categories %}
@@ -16,6 +28,12 @@
 	</p>
 	{%- endif %}
 	{%- if section.extra.subsections and category in section.extra.subsections %}
+		<nav class="projects-subnav" aria-label="{{ category }} subsections">
+			{%- for subcategory in section.extra.subsections[category] %}
+			{%- set subcategory_id = category_id ~ "-" ~ (subcategory | slugify) %}
+			<a href="#{{ subcategory_id }}">{{ subcategory }}</a>
+			{%- endfor %}
+		</nav>
 		{%- set card_heading_tag = "h4" %}
 		{%- for subcategory in section.extra.subsections[category] %}
 		{%- set subcategory_id = category_id ~ "-" ~ (subcategory | slugify) %}

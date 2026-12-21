@@ -5,7 +5,10 @@
 	<header class="about-hero">
 		<h1><code>{{ page.title }}</code></h1>
 		<p class="about-name">{{ page.extra.name }}</p>
-		<p class="about-location">{{ page.extra.location }}</p>
+		<p class="about-meta">
+			{{- page.extra.location -}}
+			{%- if page.extra.email %} · <a href="mailto:{{ page.extra.email }}">{{ page.extra.email }}</a>{% endif -%}
+		</p>
 		<p class="about-lead">{{ page.extra.intro }}</p>
 		<nav class="about-links" aria-label="Background and work">
 			{%- if page.extra.detailed | default(value=false) %}

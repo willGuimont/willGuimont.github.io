@@ -6,7 +6,7 @@ template = "about.html"
 detailed = true
 name = "William Guimont-Martin"
 location = "Québec, Canada"
-email = "william.guimont-martin@norlab.ulaval.ca"
+email = "willGuimont@gmail.com"
 intro = "I am a doctoral researcher in computer science at Université Laval. My research focuses on deep learning and 3D sensors for autonomous vehicles, with broader interests in point clouds, LiDAR, computer vision, and mobile robotics."
 +++
 

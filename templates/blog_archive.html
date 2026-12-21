@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block content %}
+{%- set blog = get_section(path="blog/_index.md") -%}
+{%- set_global years = [] -%}
+{%- for post in blog.pages -%}
+	{%- set y = post.date | date(format="%Y") -%}
+	{%- if y not in years -%}
+		{%- set_global years = [...years, y] -%}
+	{%- endif -%}
+{%- endfor -%}
+
+<header class="archive-heading">
+	<h1><code>{{ page.title }}</code></h1>
+	<p class="archive-subtitle">
+		{{ blog.pages | length }} posts across {{ years | length }} years ·
+		<a href="{{ get_url(path='@/blog/_index.md') }}">Paginated blog</a> ·
+		<a href="{{ get_url(path='tags') }}">Browse by tags</a>
+	</p>
+	<nav class="projects-jump-nav" aria-label="Archive years">
+		{%- for y in years %}
+		{%- set_global count = 0 %}
+		{%- for post in blog.pages %}
+			{%- if (post.date | date(format="%Y")) == y %}
+				{%- set_global count = count + 1 %}
+			{%- endif %}
+		{%- endfor %}
+		<a class="projects-jump-pill" href="#year-{{ y }}">{{ y }} <span class="projects-jump-count">{{ count }}</span></a>
+		{%- endfor %}
+	</nav>
+</header>
+
+{%- for y in years %}
+{%- set_global year_posts = [] %}
+{%- for post in blog.pages %}
+	{%- if (post.date | date(format="%Y")) == y %}
+		{%- set_global year_posts = [...year_posts, post] %}
+	{%- endif %}
+{%- endfor %}
+<section class="archive-year" aria-labelledby="year-{{ y }}">
+	<h2 id="year-{{ y }}">
+		<a class="zola-anchor" href="#year-{{ y }}" aria-label="Anchor link for: {{ y }}">{{ y }}</a>
+		<span class="archive-year-count">{{ year_posts | length }}</span>
+	</h2>
+	<ul class="archive-list">
+		{%- for post in year_posts %}
+		<li class="archive-item">
+			<time class="archive-date" datetime="{{ post.date }}">{{ post.date | date(format="%b %d") }}</time>
+			<a class="archive-title" href="{{ post.permalink }}">{{ post.title }}</a>
+			{%- if post.taxonomies.tags %}
+			<span class="archive-tags">
+				{%- for tag in post.taxonomies.tags %}
+				{%- if loop.index <= 3 %}
+				<a href="{{ get_taxonomy_url(kind='tags', name=tag) }}">{{ tag }}</a>
+				{%- endif %}
+				{%- endfor %}
+			</span>
+			{%- endif %}
+		</li>
+		{%- endfor %}
+	</ul>
+</section>
+{%- endfor %}
+{% endblock content %}
