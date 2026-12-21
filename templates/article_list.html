@@ -33,6 +33,8 @@
 	<small>
 		{%- if section and section.relative_path == "blog/_index.md" -%}
 			<a href="{{ get_url(path='@/blog-archive/index.md') }}">Browse archive by year</a> ·
+		{%- elif section and section.relative_path == "creative/_index.md" -%}
+			<a href="{{ get_url(path='@/creative-archive/index.md') }}">Browse archive by year</a> ·
 		{%- endif -%}
 		{%- if config.taxonomies | length > 0 -%}
 			{%- for taxon in config.taxonomies -%}

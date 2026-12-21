@@ -1,7 +1,9 @@
 {% extends "base.html" %}
 
 {% block content %}
-{%- set blog = get_section(path="blog/_index.md") -%}
+{%- set archive_section_path = page.extra.archive_section | default(value="blog/_index.md") -%}
+{%- set archive_label = page.extra.archive_label | default(value="Paginated blog") -%}
+{%- set blog = get_section(path=archive_section_path) -%}
 {%- set_global years = [] -%}
 {%- for post in blog.pages -%}
 	{%- set y = post.date | date(format="%Y") -%}
@@ -9,12 +11,14 @@
 		{%- set_global years = [...years, y] -%}
 	{%- endif -%}
 {%- endfor -%}
+{%- set post_count = blog.pages | length -%}
+{%- set year_count = years | length -%}
 
 <header class="archive-heading">
 	<h1><code>{{ page.title }}</code></h1>
 	<p class="archive-subtitle">
-		{{ blog.pages | length }} posts across {{ years | length }} years ·
-		<a href="{{ get_url(path='@/blog/_index.md') }}">Paginated blog</a> ·
+		{{ post_count }} post{% if post_count != 1 %}s{% endif %} across {{ year_count }} year{% if year_count != 1 %}s{% endif %} ·
+		<a href="{{ get_url(path='@/' ~ archive_section_path) }}">{{ archive_label }}</a> ·
 		<a href="{{ get_url(path='tags') }}">Browse by tags</a>
 	</p>
 	<nav class="projects-jump-nav" aria-label="Archive years">
