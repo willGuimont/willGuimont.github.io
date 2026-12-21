@@ -1,9 +1,9 @@
 +++
 title = "DBSCAN"
 description = "A from-scratch Python implementation of DBSCAN density-based clustering"
-weight = 360
+date = 2018-09-15
+weight = 358
 [extra]
-year = 2018
 category = "Tools & Experiments"
 subcategory = "Algorithms & Experiments"
 source_url = "https://github.com/willGuimont/DBSCAN"

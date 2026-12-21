@@ -1,9 +1,9 @@
 +++
 title = "tiny-lab"
 description = "A collection of tiny Zig projects, including a software 3D renderer running in the browser"
+date = 2026-10-19
 weight = 1
 [extra]
-year = 2026
 category = "Interactive Labs"
 app_url = "https://willguimont.com/tiny-lab/"
 action_label = "Explore the projects"

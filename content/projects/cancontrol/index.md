@@ -1,7 +1,7 @@
 +++
 title = "CanControl"
 description = "Control FRC-compatible motor controllers from Arduino"
-date = 2026-01-16
+date = 2025-11-17
 weight = 210
 [extra]
 category = "Libraries"

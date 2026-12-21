@@ -1,9 +1,9 @@
 +++
 title = "Revduino"
 description = "An Arduino library for non-CAN REV Robotics devices, starting with the Color Sensor V3"
+date = 2026-10-27
 weight = 212
 [extra]
-year = 2026
 category = "Libraries"
 platformio_url = "https://registry.platformio.org/libraries/willguimont/Revduino"
 source_url = "https://github.com/willGuimont/Revduino"

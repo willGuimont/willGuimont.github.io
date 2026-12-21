@@ -1,9 +1,9 @@
 +++
 title = "Bash & Docker Workshops"
 description = "Hands-on workshops on shell scripting, automation, and Docker containerization for operating systems"
+date = 2023-09-08
 weight = 280
 [extra]
-year = 2023
 category = "Pedagogy"
 course_code = "IFT-2001 / GLO-2001"
 blog_post = "blog/2025-09-06-bash-workshop/index.md"

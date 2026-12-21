@@ -1,9 +1,9 @@
 +++
 title = "poisson"
 description = "Fast Poisson-disk sampling implemented in Odin and visualized with raylib"
+date = 2026-01-12
 weight = 340
 [extra]
-year = 2026
 category = "Tools & Experiments"
 subcategory = "Algorithms & Experiments"
 source_url = "https://github.com/willGuimont/poisson"

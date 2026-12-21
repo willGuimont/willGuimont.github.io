@@ -1,5 +1,5 @@
 +++
-insert_anchor_links = "left"
+insert_anchor_links = "heading"
 title = "Home"
 description = "William Guimont-Martin’s research in robotics, AI, and 3D perception, alongside software projects, technical articles, papers, and creative writing."
 +++

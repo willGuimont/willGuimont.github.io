@@ -1,9 +1,9 @@
 +++
 title = "haskell-go"
 description = "An implementation of Go written in Haskell with Gloss"
+date = 2019-07-03
 weight = 318
 [extra]
-year = 2019
 category = "Tools & Experiments"
 subcategory = "Games"
 source_url = "https://github.com/willGuimont/haskell-go"

@@ -1,9 +1,9 @@
 +++
 title = "circleintersect"
 description = "A Python port of Peter Kovesi's circle-intersection solver"
-weight = 355
+date = 2019-10-12
+weight = 354
 [extra]
-year = 2019
 category = "Tools & Experiments"
 subcategory = "Algorithms & Experiments"
 source_url = "https://github.com/willGuimont/circleintersect"

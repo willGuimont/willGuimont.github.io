@@ -1,9 +1,9 @@
 +++
 title = "Hub2Lab"
 description = "An Odin CLI tool for mirroring GitHub repositories to GitLab or backing them up locally"
+date = 2026-01-26
 weight = 330
 [extra]
-year = 2026
 category = "Tools & Experiments"
 subcategory = "Tools"
 source_url = "https://github.com/willGuimont/hub2lab"

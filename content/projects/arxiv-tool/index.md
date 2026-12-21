@@ -1,11 +1,10 @@
 +++
 title = "arxiv_tool"
 description = "A Python tool for preparing paper source files for arXiv submission"
-date = 2025-01-01
+date = 2024-05-10
 weight = 220
 [extra]
 category = "Libraries"
-year = 2025
 pypi_url = "https://pypi.org/project/arxiv-tool/"
 source_url = "https://github.com/willGuimont/arxiv_tool"
 screenshot = "project.svg"

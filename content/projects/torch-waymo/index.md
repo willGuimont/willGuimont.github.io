@@ -1,8 +1,8 @@
 +++
 title = "torch_waymo"
 description = "Load and convert the Waymo Open Dataset for PyTorch"
-date = 2023-02-02
-weight = 240
+date = 2023-01-30
+weight = 230
 [extra]
 category = "Libraries"
 pypi_url = "https://pypi.org/project/torch-waymo/"

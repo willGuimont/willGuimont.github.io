@@ -1,9 +1,9 @@
 +++
 title = "brainfuck-excel"
 description = "A Brainfuck interpreter built entirely inside a Microsoft Excel spreadsheet"
-weight = 350
+date = 2021-01-02
+weight = 348
 [extra]
-year = 2022
 category = "Tools & Experiments"
 subcategory = "Algorithms & Experiments"
 app_url = "https://docs.google.com/spreadsheets/d/1jM3uDts4-NAEBKoTjXUl6loZ80uriQ5JJknW4EYtlEI/edit?usp=sharing"

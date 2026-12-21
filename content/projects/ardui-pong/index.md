@@ -1,9 +1,9 @@
 +++
 title = "Ardui-Pong"
 description = "Hardware-controlled Pong built with Arduino potentiometers and Processing"
+date = 2015-04-06
 weight = 320
 [extra]
-year = 2017
 category = "Tools & Experiments"
 subcategory = "Games"
 app_url = "https://www.youtube.com/watch?v=xdZiik4S99w"

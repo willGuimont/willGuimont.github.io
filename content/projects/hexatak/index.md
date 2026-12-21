@@ -1,7 +1,7 @@
 +++
 title = "Hexatak"
 description = "A hex-grid puzzle about merging and stacking stones to build a road across the board"
-date = 2026-07-10
+date = 2026-07-02
 weight = 110
 [extra]
 category = "Games"

@@ -1,7 +1,7 @@
 +++
 title = "Dashy Dango"
 description = "A game about dashing"
-date = 2022-08-01
+date = 2022-07-19
 weight = 120
 [extra]
 category = "Games"

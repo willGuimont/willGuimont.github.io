@@ -2,7 +2,7 @@
 title = "transformers"
 description = "Readable, heavily commented PyTorch implementations of Transformer architectures for research"
 date = 2023-03-23
-weight = 345
+weight = 342
 [extra]
 category = "Tools & Experiments"
 subcategory = "Algorithms & Experiments"

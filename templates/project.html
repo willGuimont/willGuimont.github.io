@@ -4,7 +4,15 @@
 <article class="project-detail">
 	<p class="project-detail-back"><a href="{{ get_url(path='projects') }}">← All projects</a></p>
 	<header>
-		<p class="project-detail-category">{{ page.extra.category }}{% if page.extra.subcategory %} · {{ page.extra.subcategory }}{% endif %}</p>
+		<p class="project-detail-category">
+			{{- page.extra.category -}}
+			{%- if page.extra.subcategory %} · {{ page.extra.subcategory }}{% endif -%}
+			{%- if page.date %} · <time datetime="{{ page.date }}">{{ page.date | date(format="%Y") }}</time>
+			{%- elif page.extra.year %} · <time datetime="{{ page.extra.year }}">{{ page.extra.year }}</time>
+			{%- elif page.extra.blog_post -%}
+				{%- set blog_post = get_page(path=page.extra.blog_post) %} · <time datetime="{{ blog_post.date }}">{{ blog_post.date | date(format="%Y") }}</time>
+			{%- endif -%}
+		</p>
 		<h1>{% if page.extra.course_code %}{{ page.extra.course_code }}<br>{% endif %}{{ page.title }}</h1>
 		<p class="project-detail-summary">{{ page.description }}</p>
 

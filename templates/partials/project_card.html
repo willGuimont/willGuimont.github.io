@@ -16,11 +16,11 @@
 	<div class="project-card-body">
 		{%- if project.date %}
 		<time class="project-card-year" datetime="{{ project.date }}">{{ project.date | date(format="%Y") }}</time>
+		{%- elif project.extra.year %}
+		<time class="project-card-year" datetime="{{ project.extra.year }}">{{ project.extra.year }}</time>
 		{%- elif project.extra.blog_post %}
 		{%- set blog_post = get_page(path=project.extra.blog_post) %}
 		<time class="project-card-year" datetime="{{ blog_post.date }}">{{ blog_post.date | date(format="%Y") }}</time>
-		{%- elif project.extra.year %}
-		<time class="project-card-year" datetime="{{ project.extra.year }}">{{ project.extra.year }}</time>
 		{%- endif %}
 		{%- if card_heading_tag == "h4" %}
 		<h4><a href="{{ project.permalink }}">{% if project.extra.course_code %}{{ project.extra.course_code }}<br>{% endif %}{{ project.title }}</a></h4>

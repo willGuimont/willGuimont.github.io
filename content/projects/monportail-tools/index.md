@@ -1,9 +1,9 @@
 +++
 title = "monportail_tools"
 description = "Python scripts to generate grading templates and prepare feedback folders for bulk upload on Université Laval's monPortail"
-weight = 336
+date = 2023-11-02
+weight = 334
 [extra]
-year = 2024
 category = "Tools & Experiments"
 subcategory = "Tools"
 source_url = "https://github.com/willGuimont/monportail_tools"

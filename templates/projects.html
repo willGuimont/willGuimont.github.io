@@ -7,13 +7,20 @@
 </header>
 
 {%- for category in section.extra.categories %}
-<section class="projects-category" aria-labelledby="{{ category | slugify }}">
-	<h2 id="{{ category | slugify }}">{{ category }}</h2>
+{%- set category_id = category | slugify %}
+<section class="projects-category" aria-labelledby="{{ category_id }}">
+	<h2 id="{{ category_id }}"><a class="zola-anchor" href="#{{ category_id }}" aria-label="Anchor link for: {{ category }}">{{ category }}</a></h2>
+	{%- if section.extra.category_links and category in section.extra.category_links %}
+	<p class="projects-category-links">
+		Browse all designs on {% for link in section.extra.category_links[category] %}{% if not loop.first %} · {% endif %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }} <span aria-hidden="true">↗</span></a>{% endfor %}
+	</p>
+	{%- endif %}
 	{%- if section.extra.subsections and category in section.extra.subsections %}
 		{%- set card_heading_tag = "h4" %}
 		{%- for subcategory in section.extra.subsections[category] %}
-		<section class="projects-subcategory" aria-labelledby="{{ category | slugify }}-{{ subcategory | slugify }}">
-			<h3 id="{{ category | slugify }}-{{ subcategory | slugify }}">{{ subcategory }}</h3>
+		{%- set subcategory_id = category_id ~ "-" ~ (subcategory | slugify) %}
+		<section class="projects-subcategory" aria-labelledby="{{ subcategory_id }}">
+			<h3 id="{{ subcategory_id }}"><a class="zola-anchor" href="#{{ subcategory_id }}" aria-label="Anchor link for: {{ subcategory }}">{{ subcategory }}</a></h3>
 			<div class="project-grid">
 				{%- for project in section.pages %}
 					{%- if project.extra.category == category and project.extra.subcategory and project.extra.subcategory == subcategory %}

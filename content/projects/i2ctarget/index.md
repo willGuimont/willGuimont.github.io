@@ -1,9 +1,9 @@
 +++
 title = "I2CTarget"
 description = "An Arduino library for writing I²C target (non-controller) devices"
+date = 2026-12-20
 weight = 214
 [extra]
-year = 2026
 category = "Libraries"
 platformio_url = "https://registry.platformio.org/libraries/willguimont/I2CTarget"
 source_url = "https://github.com/willGuimont/I2CTarget"

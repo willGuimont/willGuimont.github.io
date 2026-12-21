@@ -1,9 +1,9 @@
 +++
 title = "sjm"
 description = "An OCaml CLI for managing and submitting SLURM jobs across multiple clusters"
+date = 2023-05-02
 weight = 335
 [extra]
-year = 2024
 category = "Tools & Experiments"
 subcategory = "Tools"
 source_url = "https://github.com/willGuimont/sjm"

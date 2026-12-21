@@ -1,9 +1,9 @@
 +++
 title = "go-zig"
 description = "The board game Go written in Zig with raylib"
+date = 2023-12-28
 weight = 312
 [extra]
-year = 2024
 category = "Tools & Experiments"
 subcategory = "Games"
 source_url = "https://github.com/willGuimont/go-zig"

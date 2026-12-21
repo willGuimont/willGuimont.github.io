@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 810" role="img" aria-labelledby="title desc">
+  <title id="title">allnite</title>
+  <desc id="desc">A JSON job queue runs overnight CLI tasks sequentially and redirects each run's output to its own log file.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07151b"/><stop offset="1" stop-color="#102934"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#7bd7ff" stroke-opacity=".06"/></pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dy="14" stdDeviation="12" flood-opacity=".35"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1440" height="810" fill="url(#bg)"/>
+  <circle cx="1270" cy="670" r="290" fill="#ffd23f" opacity=".05"/>
+  <circle cx="230" cy="110" r="230" fill="#b889ff" opacity=".05"/>
+  <rect width="1440" height="810" fill="url(#grid)"/>
+
+  <text x="90" y="115" fill="#ffd23f" font-family="ui-monospace,monospace" font-size="28" font-weight="700" letter-spacing="6">NIM / JOB SCHEDULER</text>
+  <text x="90" y="190" fill="#f5f7f8" font-family="Georgia,serif" font-size="76">allnite</text>
+
+  <!-- Left: JSON Config Card -->
+  <g transform="translate(90 265)" filter="url(#shadow)">
+    <rect width="530" height="430" rx="22" fill="#0b1a21" stroke="#344b55" stroke-width="3.5"/>
+    <path d="M0 22C0 10 10 0 22 0h486c12 0 22 10 22 22v36H0V22z" fill="#142c38"/>
+    <text x="28" y="38" fill="#ffd23f" font-family="ui-monospace,monospace" font-size="19" font-weight="700">config.json</text>
+
+    <g font-family="ui-monospace,monospace" font-size="19" xml:space="preserve">
+      <text x="28" y="100" fill="#9fb1b8">{</text>
+      <text x="28" y="136" fill="#66ccff">  "logDir": <tspan fill="#48d7b0">"logs"</tspan>,</text>
+      <text x="28" y="172" fill="#66ccff">  "runs": [</text>
+      <text x="28" y="208" fill="#9fb1b8">    { <tspan fill="#66ccff">"name"</tspan>: <tspan fill="#ffd23f">"train_seed1"</tspan>,</text>
+      <text x="28" y="242" fill="#9fb1b8">      <tspan fill="#66ccff">"redirectLog"</tspan>: <tspan fill="#b889ff">true</tspan> },</text>
+      <text x="28" y="282" fill="#9fb1b8">    { <tspan fill="#66ccff">"name"</tspan>: <tspan fill="#ffd23f">"train_seed2"</tspan>,</text>
+      <text x="28" y="316" fill="#9fb1b8">      <tspan fill="#66ccff">"redirectLog"</tspan>: <tspan fill="#b889ff">true</tspan> },</text>
+      <text x="28" y="356" fill="#9fb1b8">    { <tspan fill="#66ccff">"name"</tspan>: <tspan fill="#ffd23f">"eval_all"</tspan> }</text>
+      <text x="28" y="392" fill="#66ccff">  ]</text>
+    </g>
+  </g>
+
+  <!-- Arrow -->
+  <path d="M645 480 H735" fill="none" stroke="#ffd23f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M720 467 l18 13 -18 13" fill="none" stroke="#ffd23f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right: Sequential Queue & Logs -->
+  <g transform="translate(765 265)" filter="url(#shadow)">
+    <rect width="585" height="430" rx="22" fill="#10242c" stroke="#ffd23f" stroke-width="3.5"/>
+    <text x="34" y="52" fill="#f5f7f8" font-family="ui-monospace,monospace" font-size="22" font-weight="700">OVERNIGHT RUN QUEUE</text>
+
+    <!-- Job 1 Done -->
+    <g transform="translate(34 84)">
+      <rect width="517" height="86" rx="14" fill="#0b1a21" stroke="#48d7b0" stroke-width="2.5"/>
+      <text x="24" y="38" fill="#f5f7f8" font-family="ui-monospace,monospace" font-size="20" font-weight="700">1. train_seed1</text>
+      <text x="24" y="68" fill="#9fb1b8" font-family="ui-monospace,monospace" font-size="16">→ logs/train_seed1.log</text>
+      <text x="493" y="48" fill="#48d7b0" font-family="ui-monospace,monospace" font-size="18" font-weight="700" text-anchor="end">✓ DONE</text>
+    </g>
+
+    <!-- Job 2 Running -->
+    <g transform="translate(34 192)">
+      <rect width="517" height="86" rx="14" fill="#0b1a21" stroke="#ffd23f" stroke-width="2.5"/>
+      <text x="24" y="38" fill="#f5f7f8" font-family="ui-monospace,monospace" font-size="20" font-weight="700">2. train_seed2</text>
+      <text x="24" y="68" fill="#9fb1b8" font-family="ui-monospace,monospace" font-size="16">→ logs/train_seed2.log</text>
+      <text x="493" y="48" fill="#ffd23f" font-family="ui-monospace,monospace" font-size="18" font-weight="700" text-anchor="end">● RUNNING</text>
+    </g>
+
+    <!-- Job 3 Queued -->
+    <g transform="translate(34 300)">
+      <rect width="517" height="86" rx="14" fill="#0b1a21" stroke="#344b55" stroke-width="2.5"/>
+      <text x="24" y="38" fill="#9fb1b8" font-family="ui-monospace,monospace" font-size="20" font-weight="700">3. eval_all</text>
+      <text x="24" y="68" fill="#718992" font-family="ui-monospace,monospace" font-size="16">→ logs/eval_all.log</text>
+      <text x="493" y="48" fill="#9fb1b8" font-family="ui-monospace,monospace" font-size="18" font-weight="700" text-anchor="end">◌ QUEUED</text>
+    </g>
+  </g>
+</svg>

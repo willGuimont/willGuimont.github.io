@@ -1,11 +1,10 @@
 +++
 title = "Tea Shelf"
 description = "A local-first tea collection and brew-timer PWA"
-date = 2026-01-01
+date = 2026-07-07
 weight = 30
 [extra]
 category = "Web Apps"
-year = 2026
 app_url = "https://willguimont.github.io/tea/"
 source_url = "https://github.com/willGuimont/tea"
 screenshot = "screenshot.png"

@@ -1,9 +1,9 @@
 +++
 title = "hexago"
 description = "Go played on a hexagonal or square board, written in Clojure"
+date = 2023-07-17
 weight = 314
 [extra]
-year = 2024
 category = "Tools & Experiments"
 subcategory = "Games"
 source_url = "https://github.com/willGuimont/hexago"

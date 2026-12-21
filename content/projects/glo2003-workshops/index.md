@@ -1,9 +1,9 @@
 +++
 title = "Testing & Refactoring Workshops"
 description = "Exercises on test-driven development, software testing, Clean Code, and refactoring in Java"
+date = 2021-07-04
 weight = 290
 [extra]
-year = 2021
 category = "Pedagogy"
 course_code = "GLO-2003"
 blog_post = "blog/2021-10-11-glo2003-workshops/index.md"

@@ -1,9 +1,9 @@
 +++
 title = "PearTransfer"
 description = "A pear-themed peer-to-peer file transfer web app powered by WebRTC"
+date = 2021-02-08
 weight = 35
 [extra]
-year = 2022
 category = "Web Apps"
 app_url = "https://willguimont.com/PearTransfer/"
 source_url = "https://github.com/willGuimont/PearTransfer"

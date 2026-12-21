@@ -1,9 +1,9 @@
 +++
 title = "Quoridor"
 description = "A desktop implementation of the strategy board game Quoridor in Nim"
+date = 2021-01-04
 weight = 316
 [extra]
-year = 2021
 category = "Tools & Experiments"
 subcategory = "Games"
 source_url = "https://github.com/willGuimont/quoridor"

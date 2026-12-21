@@ -1,9 +1,9 @@
 +++
 title = "godin"
 description = "The board game Go written in Odin with raylib"
+date = 2026-01-12
 weight = 310
 [extra]
-year = 2026
 category = "Tools & Experiments"
 subcategory = "Games"
 source_url = "https://github.com/willGuimont/godin"

@@ -1,11 +1,10 @@
 +++
 title = "Learnable Fourier Positional Encoding"
 description = "PyTorch implementation of learnable Fourier features for spatial positions"
-date = 2024-01-01
-weight = 230
+date = 2021-12-14
+weight = 240
 [extra]
 category = "Libraries"
-year = 2024
 pypi_url = "https://pypi.org/project/learnable-fourier-positional-encoding/"
 source_url = "https://github.com/willGuimont/learnable_fourier_positional_encoding"
 screenshot = "project.svg"
