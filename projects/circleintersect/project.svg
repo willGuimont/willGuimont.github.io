@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 810" role="img" aria-labelledby="title desc">
+  <title id="title">circleintersect</title>
+  <desc id="desc">Two intersecting circles on a coordinate grid with centers, radii, and highlighted intersection points P1 and P2.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07151b"/><stop offset="1" stop-color="#132933"/></linearGradient>
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse"><path d="M54 0H0V54" fill="none" stroke="#9bb0b8" stroke-opacity=".08"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1440" height="810" fill="url(#bg)"/>
+  <circle cx="960" cy="405" r="320" fill="#66ccff" opacity=".045"/>
+  <circle cx="240" cy="700" r="240" fill="#ffd23f" opacity=".04"/>
+
+  <text x="90" y="130" fill="#66ccff" font-family="ui-monospace,monospace" font-size="28" font-weight="700" letter-spacing="6">PYTHON / GEOMETRY</text>
+  <text x="90" y="218" fill="#f5f7f8" font-family="Georgia,serif" font-size="74">circleintersect</text>
+  <text x="90" y="286" fill="#9fb1b8" font-family="ui-monospace,monospace" font-size="23">ANALYTIC INTERSECTION</text>
+
+  <!-- Equations card -->
+  <g transform="translate(90 380)" font-family="ui-monospace,monospace">
+    <rect width="430" height="270" rx="22" fill="#10242c" stroke="#344b55" stroke-width="2.5"/>
+    <text x="34" y="56" fill="#66ccff" font-size="22" font-weight="700">C₁ = (x₁, y₁), r₁</text>
+    <text x="34" y="102" fill="#b889ff" font-size="22" font-weight="700">C₂ = (x₂, y₂), r₂</text>
+    <line x1="34" y1="134" x2="396" y2="134" stroke="#284857" stroke-width="2"/>
+    <text x="34" y="176" fill="#f5f7f8" font-size="20">d = ‖C₂ − C₁‖</text>
+    <text x="34" y="216" fill="#9fb1b8" font-size="18">|r₁ − r₂| ≤ d ≤ r₁ + r₂</text>
+    <text x="34" y="248" fill="#ffd23f" font-size="20" font-weight="700">→ { P₁, P₂ }</text>
+  </g>
+
+  <!-- Geometric Diagram Frame -->
+  <g transform="translate(590 85)">
+    <rect width="760" height="640" rx="26" fill="#0b1c24" stroke="#344b55" stroke-width="3.5"/>
+    <rect x="20" y="20" width="720" height="600" rx="16" fill="url(#grid)"/>
+
+    <!--
+      Exact circle intersection geometry:
+      C1 = (275, 340), r1 = 210
+      C2 = (515, 340), r2 = 170
+      d = 240
+      a = (r1^2 - r2^2 + d^2) / (2d) = (44100 - 28900 + 57600) / 480 = 72800 / 480 = 151.67
+      x_p = 275 + 151.67 = 426.67
+      h = sqrt(210^2 - 151.67^2) = sqrt(44100 - 23003) = sqrt(21097) = 145.25
+      P1 = (426.7, 194.8), P2 = (426.7, 485.2)
+    -->
+    <!-- Soft fills -->
+    <circle cx="275" cy="340" r="210" fill="#66ccff" opacity=".08" stroke="#66ccff" stroke-width="5"/>
+    <circle cx="515" cy="340" r="170" fill="#b889ff" opacity=".08" stroke="#b889ff" stroke-width="5"/>
+
+    <!-- Radical chord P1-P2 & center-to-center line d -->
+    <line x1="426.7" y1="194.8" x2="426.7" y2="485.2" stroke="#ffd23f" stroke-width="3" stroke-dasharray="8 8" opacity=".8"/>
+    <line x1="275" y1="340" x2="515" y2="340" stroke="#9fb1b8" stroke-width="3" stroke-dasharray="8 8"/>
+
+    <!-- Radii to P1 -->
+    <line x1="275" y1="340" x2="426.7" y2="194.8" stroke="#66ccff" stroke-width="3.5"/>
+    <line x1="515" y1="340" x2="426.7" y2="194.8" stroke="#b889ff" stroke-width="3.5"/>
+
+    <!-- Right-angle marker at (426.7, 340) -->
+    <path d="M426.7 322h18v18" fill="none" stroke="#9fb1b8" stroke-width="2.5"/>
+
+    <!-- Labels -->
+    <g font-family="ui-monospace,monospace" font-size="22" font-weight="700">
+      <text x="330" y="254" fill="#66ccff">r₁</text>
+      <text x="482" y="254" fill="#b889ff">r₂</text>
+      <text x="352" y="368" fill="#9fb1b8" text-anchor="middle">d</text>
+      <text x="255" y="378" fill="#66ccff" text-anchor="middle">C₁</text>
+      <text x="535" y="378" fill="#b889ff" text-anchor="middle">C₂</text>
+      <text x="427" y="168" fill="#ffd23f" text-anchor="middle">P₁</text>
+      <text x="427" y="528" fill="#ffd23f" text-anchor="middle">P₂</text>
+    </g>
+
+    <!-- Centers -->
+    <circle cx="275" cy="340" r="8" fill="#66ccff"/>
+    <circle cx="515" cy="340" r="8" fill="#b889ff"/>
+
+    <!-- Highlighted Intersection Points -->
+    <g filter="url(#glow)">
+      <circle cx="426.7" cy="194.8" r="13" fill="#ffd23f" stroke="#07151b" stroke-width="4"/>
+      <circle cx="426.7" cy="485.2" r="13" fill="#ffd23f" stroke="#07151b" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

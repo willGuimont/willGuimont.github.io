@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 810" role="img" aria-labelledby="title desc">
+  <title id="title">I2CTarget</title>
+  <desc id="desc">An I²C controller board communicates with an Arduino board configured as an I²C target over yellow SCL and green SDA lines.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07151b"/><stop offset="1" stop-color="#102934"/></linearGradient>
+    <linearGradient id="pcb" x2="1" y2="1"><stop stop-color="#1685a7"/><stop offset="1" stop-color="#0b526d"/></linearGradient>
+    <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#e7edef"/><stop offset=".5" stop-color="#75858c"/><stop offset="1" stop-color="#cbd4d7"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#7bd7ff" stroke-opacity=".06"/></pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dy="15" stdDeviation="13" flood-opacity=".35"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1440" height="810" fill="url(#bg)"/>
+  <circle cx="1320" cy="690" r="315" fill="#66ccff" opacity=".045"/><circle cx="410" cy="-65" r="245" fill="#21c55d" opacity=".045"/>
+  <rect width="1440" height="810" fill="url(#grid)"/>
+  <text x="90" y="115" fill="#66ccff" font-family="ui-monospace,monospace" font-size="28" font-weight="700" letter-spacing="7">ARDUINO / I²C</text>
+  <text x="90" y="190" fill="#f5f7f8" font-family="Georgia,serif" font-size="72">I2CTarget</text>
+
+  <g transform="translate(95 290)" filter="url(#shadow)">
+    <rect width="290" height="270" rx="26" fill="#142c38" stroke="#66ccff" stroke-width="4"/>
+    <g fill="#07151b" stroke="#9fb1b8" stroke-width="4"><circle cx="25" cy="25" r="10"/><circle cx="265" cy="25" r="10"/><circle cx="25" cy="245" r="10"/><circle cx="265" cy="245" r="10"/></g>
+    <g fill="#9fb1b8">
+      <rect x="104" y="62" width="10" height="16" rx="2"/><rect x="124" y="62" width="10" height="16" rx="2"/><rect x="144" y="62" width="10" height="16" rx="2"/><rect x="164" y="62" width="10" height="16" rx="2"/>
+      <rect x="104" y="172" width="10" height="16" rx="2"/><rect x="124" y="172" width="10" height="16" rx="2"/><rect x="144" y="172" width="10" height="16" rx="2"/><rect x="164" y="172" width="10" height="16" rx="2"/>
+      <rect x="74" y="92" width="16" height="10" rx="2"/><rect x="74" y="112" width="16" height="10" rx="2"/><rect x="74" y="132" width="16" height="10" rx="2"/><rect x="74" y="152" width="16" height="10" rx="2"/>
+      <rect x="188" y="92" width="16" height="10" rx="2"/><rect x="188" y="112" width="16" height="10" rx="2"/><rect x="188" y="132" width="16" height="10" rx="2"/><rect x="188" y="152" width="16" height="10" rx="2"/>
+    </g>
+    <rect x="89" y="75" width="100" height="100" rx="12" fill="#111719" stroke="#7f8a8e" stroke-width="4"/>
+    <circle cx="107" cy="93" r="4.5" fill="#66ccff"/>
+    <text x="139" y="133" fill="#d9f4fb" font-family="ui-monospace,monospace" font-size="22" font-weight="700" text-anchor="middle">MCU</text>
+    <rect x="260" y="75" width="36" height="125" rx="5" fill="#edf0ee" stroke="#9fb1b8" stroke-width="3"/>
+    <circle cx="278" cy="100" r="6" fill="#ffd23f"/><circle cx="278" cy="178" r="6" fill="#21c55d"/>
+    <text x="139" y="226" fill="#9fb1b8" font-family="ui-monospace,monospace" font-size="18" font-weight="700" text-anchor="middle">BUS HOST</text>
+  </g>
+  <text x="240" y="622" fill="#9fb1b8" font-family="ui-monospace,monospace" font-size="24" text-anchor="middle">I²C CONTROLLER</text>
+
+  <g fill="none" stroke-width="12" stroke-linecap="round" filter="url(#glow)">
+    <path d="M395 390H995" stroke="#ffd23f"/>
+    <path d="M395 468H995" stroke="#21c55d"/>
+  </g>
+  <g fill="#07151b" stroke-width="5">
+    <circle cx="535" cy="390" r="12" stroke="#ffd23f"/>
+    <circle cx="695" cy="468" r="12" stroke="#21c55d"/>
+    <circle cx="855" cy="390" r="12" stroke="#ffd23f"/>
+  </g>
+  <g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M748 342l14 9-14 9" stroke="#ffd23f"/>
+    <path d="M642 503l-14 9 14 9" stroke="#21c55d"/>
+    <path d="M748 503l14 9-14 9" stroke="#21c55d"/>
+  </g>
+  <g font-family="ui-monospace,monospace" font-size="24" font-weight="700" text-anchor="middle">
+    <text x="695" y="358" fill="#ffd23f">SCL</text>
+    <text x="695" y="519" fill="#21c55d">SDA</text>
+  </g>
+  <g transform="translate(607 564)">
+    <rect width="176" height="40" rx="20" fill="#142c38" stroke="#66ccff" stroke-width="2.5"/>
+    <text x="88" y="27" fill="#d9f4fb" font-family="ui-monospace,monospace" font-size="19" font-weight="700" text-anchor="middle">ADDR 0x09</text>
+  </g>
+
+  <g transform="translate(995 285)" filter="url(#shadow)">
+    <path d="M314 0H40L0 40v198l40 42h274c20 0 36-16 36-36V36c0-20-16-36-36-36z" fill="url(#pcb)" stroke="#66ccff" stroke-width="4"/>
+    <path d="M283 62h62v78h-62z" fill="url(#metal)" stroke="#e6edef" stroke-width="3"/><path d="M295 80h38v43h-38z" fill="#26333a"/>
+    <rect x="285" y="184" width="73" height="59" rx="9" fill="#11191d" stroke="#607078" stroke-width="3"/><circle cx="334" cy="214" r="13" fill="#05090b" stroke="#819096" stroke-width="3"/>
+    <g fill="#172127" stroke="#9aa9ae" stroke-width="2"><rect x="59" y="13" width="202" height="27" rx="4"/><rect x="59" y="240" width="202" height="27" rx="4"/></g>
+    <g fill="#eef5f6">
+      <circle cx="83" cy="26" r="4"/><circle cx="106" cy="26" r="4"/><circle cx="129" cy="26" r="4"/><circle cx="152" cy="26" r="4"/><circle cx="175" cy="26" r="4"/><circle cx="198" cy="26" r="4"/><circle cx="221" cy="26" r="4"/><circle cx="244" cy="26" r="4"/>
+      <circle cx="83" cy="253" r="4"/><circle cx="106" cy="253" r="4"/><circle cx="129" cy="253" r="4"/><circle cx="152" cy="253" r="4"/><circle cx="175" cy="253" r="4"/><circle cx="198" cy="253" r="4"/><circle cx="221" cy="253" r="4"/><circle cx="244" cy="253" r="4"/>
+    </g>
+    <rect x="26" y="72" width="47" height="35" rx="4" fill="#dfe6e8" stroke="#77888e" stroke-width="3"/><circle cx="45" cy="153" r="10" fill="#48d7b0"/><circle cx="45" cy="187" r="10" fill="#f1b56b"/>
+    <g transform="translate(112 108)" fill="none" stroke="#f4fbfc" stroke-linecap="round"><path d="M0 27c16-31 42-31 62 0s45 31 63 0c-18-31-43-31-63 0S16 58 0 27z" stroke-width="7"/><path d="M17 27h23M29 15v24M86 27h23" stroke-width="4"/></g>
+    <text x="175" y="202" fill="#d9f4fb" font-family="ui-monospace,monospace" font-size="18" text-anchor="middle">ARDUINO</text>
+  </g>
+  <text x="1170" y="622" fill="#9fb1b8" font-family="ui-monospace,monospace" font-size="24" text-anchor="middle">I²C TARGET</text>
+</svg>
