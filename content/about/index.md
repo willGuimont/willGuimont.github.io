@@ -1,12 +1,12 @@
 +++
 title = "wigum::about"
-description = "William Guimont-Martin: researcher, programmer, and educator working in robotics, artificial intelligence, and computer vision."
+description = "William Guimont-Martin: Ph.D. candidate in deep learning and mobile robotics at Université Laval. Inventor."
 template = "about.html"
 [extra]
 name = "William Guimont-Martin"
 location = "Québec, Canada"
 email = "willGuimont@gmail.com"
-intro = "I'm a researcher, programmer, and educator. I'm currently pursuing a Ph.D. in computer science at Université Laval, working at the intersection of robotics, artificial intelligence, and computer vision."
+intro = "Ph.D. candidate in deep learning and mobile robotics at Université Laval. Inventor."
 +++
 
 ## What I work on
